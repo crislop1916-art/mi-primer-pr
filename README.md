@@ -1,8 +1,8 @@
 # Mi primer PR
 
-Este es un repositorio de practica para aprender a trabajar con Git, GitHub y Pull Requests.
+Este es un repositorio de práctica para aprender a trabajar con Git, GitHub y Pull Requests.
 
-## Que es esto?
+## Qué es esto?
 
 Un proyecto sencillo pensado para probar el flujo completo:
 
@@ -15,4 +15,4 @@ Un proyecto sencillo pensado para probar el flujo completo:
 
 - Crea una rama nueva desde `main`.
 - Haz tus cambios.
-- Abre un PR describiendo que hiciste y por que.
+- Abre un PR describiendo qué hiciste y por qué.
